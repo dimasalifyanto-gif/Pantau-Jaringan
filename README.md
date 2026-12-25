@@ -37,10 +37,10 @@ This project is part of my learning journey in software development and computer
 ![Main Dashboard](screenshots/1.png)
 
 ### 2. Network Topology
-![Network Topology](screenshots/2.png)
+![Network Topology](screenshots/3.png)
 
 ### 3. Network Analytics
-![Network Analytics](screenshots/3.png)
+![Network Analytics](screenshots/4.png)
 
 ---
 
