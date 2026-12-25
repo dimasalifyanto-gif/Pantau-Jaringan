@@ -29,6 +29,23 @@ Pantau Jaringan is designed to provide a visual overview of connected devices an
 
 This project is part of my learning journey in software development and computer networking.
 
+---
+
+## 📸 Application Preview
+
+### 1. Main Dashboard
+![Main Dashboard](screenshots/1.png)
+
+### 2. Network Topology
+![Network Topology](screenshots/2.png)
+
+### 3. Network Analytics
+![Network Analytics](screenshots/3.png)
+
+---
+
+Developed by **Dimas Alifianto**
+
 ## 👨‍💻 Developer
 
 **Dimas Alifianto**
